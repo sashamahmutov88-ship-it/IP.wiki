@@ -1,3 +1,3 @@
 # Привет я парень из ветлужанки
 ## лабараторная 1
-https://sashamahmutov88-ship-it.github.io/IP/lab1/aboutme.html
+https://sashamahmutov88-ship-it.github.io/IP/lab1/aboutme_lab1.html
