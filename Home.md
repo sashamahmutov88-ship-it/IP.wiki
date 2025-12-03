@@ -7,4 +7,4 @@ https://sashamahmutov88-ship-it.github.io/IP/lab2/journal.html
  
 
 ## Лаба 3
-https://sashamahmutov88-ship-it.github.io/IP/lab2/before_29.html
+https://sashamahmutov88-ship-it.github.io/IP/lab3/before_29.html
